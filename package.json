@@ -1,0 +1,19 @@
+{
+  "name": "suit-rental-and-sales",
+  "version": "1.0.0",
+  "description": "A web system for renting and selling suits.",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "packages/server",
+    "packages/client"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev -w packages/server",
+    "dev:client": "npm run dev -w packages/client",
+    "start:server": "npm start -w packages/server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
